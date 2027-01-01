@@ -1,0 +1,9 @@
+local_date,local_time,event,outcome,acceptance
+2026-12-29,17:51,Programming completion,8 of 8 transactions finished with warnings,version read-back only
+2026-12-29,18:04,Vehicle test,129 displayed rows 35 present 86 historic 8 unknown,not fully accepted
+2026-12-29,18:12,Active tank level,zero readings,unresolved
+2026-12-29,18:28:00,First nonzero active tank level,85.35 percent approximate,signal observed but unverified physical liquid level
+2026-12-29,18:30:22,Last nonzero active tank level,83.06884765625 percent and mass 0 grams,inconsistent signal
+2026-12-30,,Repeated active tank samples,4890 readings all zero,failed
+2026-12-30,,Estimated reductant range,4347 readings all 799 km,not the start-inhibit countdown
+2026-12-30,14:34:59,Service test ended,reported fault,failed

@@ -5,6 +5,8 @@ A public, reproducible reference dataset for independent automotive engineering 
 ## Contents
 | Path | Purpose |
 |---|---|
+| `data/ecu-readback-matrix.csv` | All 18 observed four-controller version records |
+| `data/diagnostic-timeline.csv` | Dated stages and acceptance outcome |
 | `data/n57-module-versions.csv` | Read-back comparison of two relevant controllers |
 | `data/scr-observations.csv` | Aggregate diagnostic observations, not synthetic raw logs |
 | `data/n20-obd-benchmarks.csv` | Independently calculated public OBD sample peaks |
@@ -13,6 +15,7 @@ A public, reproducible reference dataset for independent automotive engineering 
 | `data/nbt-compatibility.csv` | Historical USB adapter compatibility evidence |
 | `data/nbt-install-observations.json` | Installation log outcomes and pending checks |
 | `data/n57-acceptance.json` | Diagnosis and recovery gates with evidence status |
+| `docs/maintenance.md` | Public export and evidence maintenance contract |
 | `docs/provenance.md` | Evidence definitions, limitations, sources |
 | `tools/validate.py` | Offline data validation and calculation |
 | `tests/test_validate.py` | Regression tests |

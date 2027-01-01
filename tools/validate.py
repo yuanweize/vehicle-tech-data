@@ -26,6 +26,13 @@ def validate():
     for row in versions:
         assert row["before"] != row["after"]
         assert all(re.fullmatch(r"\d{3}\.\d{3}\.\d{3}", row[k]) for k in ("before", "after"))
+    matrix = rows("ecu-readback-matrix.csv")
+    assert len(matrix) == 18
+    assert set(r["ecu"] for r in matrix) == {"ZGW2", "SCR", "DME", "DSC2"}
+    assert all(r["after"] == r["planned_target"] and r["match"] == "true" for r in matrix)
+    assert len({(r["ecu"],r["component_class"],r["component_id"]) for r in matrix}) == len(matrix)
+    timeline = rows("diagnostic-timeline.csv")
+    assert len(timeline) == 8 and timeline[-1]["acceptance"] == "failed"
     observations = rows("scr-observations.csv")
     lookup = {(r["date_local"], r["metric"]): r for r in observations}
     nonzero = lookup[("2026-12-29", "active_tank_level")]
@@ -52,7 +59,7 @@ def validate():
     assert all(re.fullmatch(r"[a-f0-9]{4}:[a-f0-9]{4}", a["usb_id"]) for a in adapters)
     install = json.loads((ROOT / "data/nbt-install-observations.json").read_text())
     assert install["physical_runtime_acceptance"].startswith("pending")
-    return {"adapter_rows":len(adapters), "installation_records":len(install["installed"]), "benchmark_rows":len(benchmarks), "module_rows":len(versions), "observation_rows":len(observations), "release_fingerprints":manifests, "acceptance_checks":len(status["checks"])}
+    return {"matrix_rows":len(matrix), "timeline_rows":len(timeline), "adapter_rows":len(adapters), "installation_records":len(install["installed"]), "benchmark_rows":len(benchmarks), "module_rows":len(versions), "observation_rows":len(observations), "release_fingerprints":manifests, "acceptance_checks":len(status["checks"])}
 
 if __name__ == "__main__":
     print(json.dumps(validate(), indent=2))
