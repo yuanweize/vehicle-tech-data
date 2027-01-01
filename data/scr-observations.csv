@@ -1,0 +1,7 @@
+date_local,metric,sample_count,value,unit,qualifier
+2026-12-29,active_tank_level,1848,279,count,nonzero samples in reviewed log
+2026-12-29,first_nonzero_active_tank_level,1,85.35,percent,unfiltered approximate
+2026-12-29,last_nonzero_active_tank_level,1,83.06884765625,percent,raw reading
+2026-12-29,simultaneous_estimated_mass,1,0,g,contradicts last nonzero level
+2026-12-30,active_tank_level,4890,0,percent,all readings equal zero
+2026-12-30,dde_estimated_reductant_range,4347,799,km,model estimate not start inhibit countdown

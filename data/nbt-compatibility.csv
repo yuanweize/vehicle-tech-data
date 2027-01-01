@@ -1,0 +1,5 @@
+adapter,usb_id,chipset,documented_driver_rate_mbit_s,evidence,qualification
+TP-Link Archer T2U Nano,2357:011e,RTL8821AU,72,community reports F10/F11/F30/F31,recommended baseline not independently road tested
+TP-Link Archer T3U,2357:012d,RTL8812BU,300,community F10,higher headroom candidate
+TP-Link Archer T3U Nano,2357:012e,RTL8812BU,300,community F15/F25,higher headroom candidate
+Mercusys MA30N,2c4e:010a,RTL8812BU,300,community F11 Android Auto,CarPlay not proven

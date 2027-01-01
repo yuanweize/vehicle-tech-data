@@ -1,0 +1,44 @@
+{
+  "platform": "HU_NBT classic Intel x86",
+  "date": "2026-12-31",
+  "evidence": "historical installation log review",
+  "installed": [
+    {
+      "component": "myNBT iD4 Apps",
+      "version": "1.5.0",
+      "result": "installation completed according to log"
+    },
+    {
+      "component": "CarPlay projection",
+      "version": "210",
+      "result": "installation completed according to log"
+    },
+    {
+      "component": "myNBT plugins",
+      "count": 14,
+      "result": "installation completed according to log"
+    },
+    {
+      "component": "NBTFoundry Manager",
+      "version": "0.59.1",
+      "result": "installation logged; head unit restarted"
+    }
+  ],
+  "not_installed": [
+    {
+      "component": "Health Studio",
+      "version": "0.4.1"
+    },
+    {
+      "component": "NBTFoundry Manager",
+      "version": "0.60.5 beta"
+    }
+  ],
+  "physical_runtime_acceptance": "pending; dual-stack coexistence, wireless session stability and OEM warning/audio functionality not verified",
+  "test_plan": [
+    "Verify original CID, factory audio, parking view, buttons, instrument warnings and recovery on stationary vehicle",
+    "Test individual app and projection stack one at a time; document any failure before evaluating combined operation",
+    "Check wireless pairing, reconnect and audio focus on exact supported adapter/firmware",
+    "Record results and maintain rollback path; no public-road testing when roadworthiness unresolved"
+  ]
+}

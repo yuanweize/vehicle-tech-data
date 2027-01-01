@@ -1,0 +1,3 @@
+sample,rows,max_torque_nm,max_throttle_percent,max_maf_kg_h,max_calculated_kw,max_calculated_ps
+limp,343,111.0,34.52,331.5,69.94,95.1
+later,874,347.5,101.49,717.5,184.02,250.2

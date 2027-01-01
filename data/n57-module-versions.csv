@@ -1,0 +1,5 @@
+controller,svt_name,address,hardware_id,hardware_version,software_slot,before,after,evidence
+DDE,DME,0x12,00000C9C,001.003.000,SWFL-1,001.054.029,070.023.000,historical read-back
+DDE,DME,0x12,00000C9C,001.003.000,SWFL-2,054.029.004,070.023.001,historical read-back
+SCR,SCR,0x0B,000012DF,002.000.000,SWFL-1,012.001.006,014.005.001,historical read-back
+SCR,SCR,0x0B,000012DF,002.000.000,SWFL-2,012.001.016,014.005.006,historical read-back

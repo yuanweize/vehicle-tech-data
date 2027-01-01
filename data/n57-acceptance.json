@@ -1,0 +1,56 @@
+{
+  "platform": "BMW F11 530d xDrive, N57 diesel, 190 kW / 560 Nm original rating",
+  "record_date": "2026-12-29 to 2026-12-30",
+  "programming": {
+    "target_modules": [
+      "ZGW2",
+      "SCR",
+      "DDE",
+      "DSC2"
+    ],
+    "completed_transactions": 8,
+    "total_transactions": 8,
+    "result": "FinishedWithWarnings",
+    "vehicle_i_step_readback": "F010-13-11-504",
+    "whole_vehicle_upgrade_verified": false
+  },
+  "postflash_scan": {
+    "total": 129,
+    "current": 35,
+    "not_present": 86,
+    "unknown": 8
+  },
+  "checks": [
+    {
+      "name": "ECU version read-back",
+      "status": "verified",
+      "basis": "four targeted modules matched specified target; not full vehicle"
+    },
+    {
+      "name": "SCR level and mass consistency",
+      "status": "failed",
+      "basis": "nonzero signal while mass is zero; later all readings zero"
+    },
+    {
+      "name": "SCR service test",
+      "status": "failed",
+      "basis": "test reported fault"
+    },
+    {
+      "name": "Physical tank, wiring, pressure and heater inspection",
+      "status": "pending"
+    },
+    {
+      "name": "Full vehicle communication and cooling fan",
+      "status": "pending"
+    },
+    {
+      "name": "Steering and suspension safety",
+      "status": "pending"
+    },
+    {
+      "name": "Post-repair complete scan, emissions and roadworthiness",
+      "status": "pending"
+    }
+  ]
+}

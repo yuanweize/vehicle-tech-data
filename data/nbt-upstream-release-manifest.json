@@ -1,0 +1,119 @@
+[
+  {
+    "repo": "valinet/nbt-aacp",
+    "tag": "v2026.12.25.154-0d6c4616",
+    "prerelease": false,
+    "name": "NBT-AndroidAuto-Installer-2026.12.25.154-0d6c4616-python.zip",
+    "sha256": "f8a397a5ad32abea1086c9c0bcce84035cc0093f1bfc6d5bfe4f18593c0bb464",
+    "bytes": 5694003,
+    "url": "https://github.com/valinet/nbt-aacp/releases/download/v2026.12.25.154-0d6c4616/NBT-AndroidAuto-Installer-2026.12.25.154-0d6c4616-python.zip"
+  },
+  {
+    "repo": "valinet/nbt-aacp",
+    "tag": "v2026.12.25.154-0d6c4616",
+    "prerelease": false,
+    "name": "NBT-AndroidAuto-Installer-2026.12.25.154-0d6c4616.exe",
+    "sha256": "29cd136b9333e4dadd155a68f9254f9854e2646eaeea79299f5746ea29a67331",
+    "bytes": 21914157,
+    "url": "https://github.com/valinet/nbt-aacp/releases/download/v2026.12.25.154-0d6c4616/NBT-AndroidAuto-Installer-2026.12.25.154-0d6c4616.exe"
+  },
+  {
+    "repo": "valinet/nbt-aacp",
+    "tag": "v2026.12.25.154-0d6c4616",
+    "prerelease": false,
+    "name": "SHA256SUMS.txt",
+    "sha256": "563863e36c128da2e10fd0afd4571e9044ca67719fc9f4ff7d6b83d622a3f892",
+    "bytes": 247,
+    "url": "https://github.com/valinet/nbt-aacp/releases/download/v2026.12.25.154-0d6c4616/SHA256SUMS.txt"
+  },
+  {
+    "repo": "valinet/nbt-aacp",
+    "tag": "v2026.12.30.210-8335a3a7",
+    "prerelease": true,
+    "name": "NBT-AndroidAuto-Installer-2026.12.30.210-8335a3a7-python.zip",
+    "sha256": "e7e4e8ead4379af953008da47134bb46de68a7cbf5df01437cee216b81d8ea69",
+    "bytes": 5788546,
+    "url": "https://github.com/valinet/nbt-aacp/releases/download/v2026.12.30.210-8335a3a7/NBT-AndroidAuto-Installer-2026.12.30.210-8335a3a7-python.zip"
+  },
+  {
+    "repo": "valinet/nbt-aacp",
+    "tag": "v2026.12.30.210-8335a3a7",
+    "prerelease": true,
+    "name": "NBT-AndroidAuto-Installer-2026.12.30.210-8335a3a7-windows.zip",
+    "sha256": "bd8d794572cc3bbe5199c792aa04ad735d9a569afb38fc9a36bdffbdb81a06e8",
+    "bytes": 22220248,
+    "url": "https://github.com/valinet/nbt-aacp/releases/download/v2026.12.30.210-8335a3a7/NBT-AndroidAuto-Installer-2026.12.30.210-8335a3a7-windows.zip"
+  },
+  {
+    "repo": "valinet/nbt-aacp",
+    "tag": "v2026.12.30.210-8335a3a7",
+    "prerelease": true,
+    "name": "SHA256SUMS.txt",
+    "sha256": "a59cd2fbbeaa0710d364b679f09811ff3ab869143242a4edf7d0095fec43e9b7",
+    "bytes": 255,
+    "url": "https://github.com/valinet/nbt-aacp/releases/download/v2026.12.30.210-8335a3a7/SHA256SUMS.txt"
+  },
+  {
+    "repo": "NBTFoundry/manager",
+    "tag": "v0.60.4",
+    "prerelease": true,
+    "name": "nbt-manager-0.60.4-x86.nbtr",
+    "sha256": "b415391c66dbd1e656de2ed3b387bf57ccd0641253f8179bd0087a6bcf2ca8c4",
+    "bytes": 8328893,
+    "url": "https://github.com/NBTFoundry/manager/releases/download/v0.60.4/nbt-manager-0.60.4-x86.nbtr"
+  },
+  {
+    "repo": "NBTFoundry/manager",
+    "tag": "v0.60.4",
+    "prerelease": true,
+    "name": "SHA256SUMS",
+    "sha256": "161d4bf6d1b4d46ed3871b4452d02e19f04d8086dad58837a99f07a6fc9c6bd6",
+    "bytes": 3869,
+    "url": "https://github.com/NBTFoundry/manager/releases/download/v0.60.4/SHA256SUMS"
+  },
+  {
+    "repo": "NBTFoundry/installer",
+    "tag": "v0.18.0",
+    "prerelease": true,
+    "name": "nbt-manager-installer-0.18.0-macos.zip",
+    "sha256": "ea0fcee1259880672f021481656540e2de8dd82e0f7aba6e17ffd9be6cf4da24",
+    "bytes": 7998582,
+    "url": "https://github.com/NBTFoundry/installer/releases/download/v0.18.0/nbt-manager-installer-0.18.0-macos.zip"
+  },
+  {
+    "repo": "NBTFoundry/installer",
+    "tag": "v0.18.0",
+    "prerelease": true,
+    "name": "nbt-manager-installer-0.18.0-windows-x64.zip",
+    "sha256": "9067669807a9fea6307b78b261921dd1d041526ec7c21f13d07bae91df14baf7",
+    "bytes": 4212066,
+    "url": "https://github.com/NBTFoundry/installer/releases/download/v0.18.0/nbt-manager-installer-0.18.0-windows-x64.zip"
+  },
+  {
+    "repo": "NBTFoundry/installer",
+    "tag": "v0.18.0",
+    "prerelease": true,
+    "name": "SHA256SUMS",
+    "sha256": "04d8f890041ea1969b7563f9d7619b675fe3ac6a5b3c00deb423027685001515",
+    "bytes": 425,
+    "url": "https://github.com/NBTFoundry/installer/releases/download/v0.18.0/SHA256SUMS"
+  },
+  {
+    "repo": "NBTFoundry/community-apps",
+    "tag": "healthstudio-v0.4.1",
+    "prerelease": true,
+    "name": "healthstudio-0.4.1-x86.nbt",
+    "sha256": "55c5a2522ee07af262fdd4c31035fdb70e5bea51096c8430754e94f1b6fe9f9d",
+    "bytes": 1497729,
+    "url": "https://github.com/NBTFoundry/community-apps/releases/download/healthstudio-v0.4.1/healthstudio-0.4.1-x86.nbt"
+  },
+  {
+    "repo": "NBTFoundry/community-apps",
+    "tag": "healthstudio-v0.4.1",
+    "prerelease": true,
+    "name": "SHA256SUMS",
+    "sha256": "65253b1ff82c6f31c7de215527e3459ddbe49db9da80d84dd09a2a7f51ef8a9e",
+    "bytes": 182,
+    "url": "https://github.com/NBTFoundry/community-apps/releases/download/healthstudio-v0.4.1/SHA256SUMS"
+  }
+]

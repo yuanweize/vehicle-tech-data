@@ -1,0 +1,38 @@
+[
+  {
+    "repo": "Kammelleon/myNBT-iD4-Apps",
+    "tag": "v1.5.0",
+    "prerelease": false,
+    "name": "myNBT-Apps-Manager-1.5.0.exe",
+    "sha256": "55460775fab191d5df045babbe1fdd337e962886e2c7e062f6937d1869359894",
+    "bytes": 187873268,
+    "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/releases/download/v1.5.0/myNBT-Apps-Manager-1.5.0.exe"
+  },
+  {
+    "repo": "Kammelleon/myNBT-iD4-Apps",
+    "tag": "v1.5.0",
+    "prerelease": false,
+    "name": "SHA256SUMS.txt",
+    "sha256": "d32fb0e03547f1b37f4721e37ed09323d669cb6ca0fa0662776124ca8bf84321",
+    "bytes": 528,
+    "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/releases/download/v1.5.0/SHA256SUMS.txt"
+  },
+  {
+    "repo": "NBTFoundry/nf-gauges",
+    "tag": "v0.26.1",
+    "prerelease": true,
+    "name": "gauges-0.26.1-x86.nbt",
+    "sha256": "2b346220d01bca460369dda021ff7a2191cf04a4505aaf8f9c3dd5718095e5cf",
+    "bytes": 1425965,
+    "url": "https://github.com/NBTFoundry/nf-gauges/releases/download/v0.26.1/gauges-0.26.1-x86.nbt"
+  },
+  {
+    "repo": "NBTFoundry/nf-gauges",
+    "tag": "v0.26.1",
+    "prerelease": true,
+    "name": "SHA256SUMS",
+    "sha256": "cb30635a14452ad1379e9afde2f317741f24501225686d38a29fa235fd1815ae",
+    "bytes": 3421,
+    "url": "https://github.com/NBTFoundry/nf-gauges/releases/download/v0.26.1/SHA256SUMS"
+  }
+]
